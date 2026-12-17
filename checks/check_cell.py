@@ -2,7 +2,7 @@
 """Compare one cell's trace with what its pixels actually do.
 
 Usage:
-    python check_cell.py <session> [file_id] [cell]     # default: first recording, cell 1
+    python checks/check_cell.py <session> [file_id] [cell]     # default: first recording, cell 1
 
 For the chosen cell (the number shown in the viewer) this prints the raw ROI
 signal before and at the trace's peak, next to the dF/F0 value saved in the
@@ -22,7 +22,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt                       # noqa: E402
 
-sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from calcium.dyes import load_session_recording      # noqa: E402
 from calcium.protocol import build_epochs            # noqa: E402

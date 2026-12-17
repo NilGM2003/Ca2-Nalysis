@@ -41,6 +41,8 @@ src/calcium/          analysis package (session-agnostic)
   plotting.py           per-file figures (cells, celltraces)
   pipeline.py           orchestration: run_session(config)
 examples/             example.json: a session to start from
+checks/               diagnostic scripts, run by hand: why a cell counts as a
+                      responder, one cell in detail, baselines, frame timing
 scripts/              utilities: tif_to_mp4.py, setup_mac.sh, make_mac_app.sh, make_icon.py
 tests/                unit tests (python -m unittest discover -s tests)
 ```

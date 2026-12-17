@@ -48,7 +48,7 @@ class FileResult:
     plot_dff: np.ndarray = None        # dF/F0 for figures/CSV (continuous)
     end_min: float = None              # protocol's END (nothing analysed after)
     ignored_eps: list = None           # epochs after END (figures only)
-    # what decided the responders (check_responders.py)
+    # what decided the responders (checks/check_responders.py)
     raw: np.ndarray = None             # raw ROI signal (the ratio for Fura-2)
     threshold: np.ndarray = None       # per cell: dF/F0 to exceed
     win_ends: list = None              # end (min) of each analysis window

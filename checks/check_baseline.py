@@ -2,7 +2,7 @@
 """Compare the dF/F0 baseline methods on one session.
 
 Usage:
-    python check_baseline.py <session> [n_examples]      # default: 8
+    python checks/check_baseline.py <session> [n_examples]      # default: 8
 
 Runs the per-file analysis three times, changing only how F0 is obtained:
 
@@ -35,7 +35,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt                      # noqa: E402
 
-sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from calcium import pipeline                          # noqa: E402
 from calcium.figstyle import (PANELS, STYLE, combo_colors,  # noqa: E402

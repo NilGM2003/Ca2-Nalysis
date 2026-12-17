@@ -3,7 +3,7 @@
 analysis counts as responders.
 
 Usage:
-    python check_responders.py <session> [file_id]      # default: the first recording
+    python checks/check_responders.py <session> [file_id]      # default: the first recording
 
 For every epoch it prints the cells whose peak dF/F0 is above their threshold
 and, next to it, how much the *raw* ROI signal really rose compared with the
@@ -21,7 +21,7 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from calcium.metrics import responder_tests, t_to_frame   # noqa: E402
 from calcium.pipeline import analyze_file            # noqa: E402

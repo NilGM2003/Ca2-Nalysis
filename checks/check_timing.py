@@ -2,7 +2,7 @@
 """Print the time axis the analysis uses for one recording.
 
 Usage:
-    python check_timing.py <session> [file_id]      # default: the first recording
+    python checks/check_timing.py <session> [file_id]      # default: the first recording
 
 Shows the first/last frame time, the frame interval (mean, min, max, and how
 many intervals are irregular) and where each protocol epoch falls in frames,
@@ -13,7 +13,7 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from calcium.dyes import load_session_recording      # noqa: E402
 from calcium.fg.units import fmt_clock            # noqa: E402
