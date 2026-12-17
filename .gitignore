@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Raw data and generated results (kept on this computer only)
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+Calci/
+2026*/
+results/
+videos/
+.*.png
+
+# The user's own sessions, ROI masks and generator files, when the workspace
+# is this folder (examples/example.json is the one session that is shared)
+/sessions/
+/rois/
+/fg/
+/Ca2+FG.md
+
+# Local state: macOS, Claude Code
+.DS_Store
+.claude/

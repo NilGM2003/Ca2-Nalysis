@@ -1,0 +1,17 @@
+[project]
+name = "ca2-nalysis"
+version = "0.1.0"
+description = "Calcium-imaging analysis for cells stimulated with focused ultrasound or chemicals"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.10.9",
+    "numpy>=2.2.6",
+    "pyqt6>=6.11.0",
+    "pyusb>=1.2",
+    "pyvisa>=1.14",
+    "pyvisa-py>=0.7",
+    "scikit-image>=0.25.2",
+    "scipy>=1.15.3",
+    "tifffile>=2025.5.10",
+]
